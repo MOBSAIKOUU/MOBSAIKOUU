@@ -38,30 +38,17 @@ I enjoy turning ideas into functional, user-friendly websites, experimenting wit
 </p>
 
 <hr />
-
-🚀 Featured Project
-
-⏱️ <a href="https://btime.site">BTime</a> — Rubik's Cube Timer
-A clean, browser-based speedcubing timer built for focused practice.
-
-- WCA Compliant Scramble generation powered by TNoodle - random-state scramble engine.
-- WCA-style inspection, and keyboard/touch timing
-- Session history, records statistics calculation, and solve penalties
-- Multiple events and customizable themes
-- Progressive Web App functionality for offline use
-
-<hr />
 🌱 Currently Exploring
 
 - React and modern frontend development
-- Firebase, Supabase, PostgreSQL, and full-stack application architecture
-- APIs, authentication, and practical backend fundamentals
+- Full-Stack development using BaaS Platforms(Supabase & Firebase)
+- APIs, authentication, and practical backend fundamentals for custom back-ends
 - Open-source collaboration and Git workflows
 
 <hr />
 🎸 Beyond the Code
 
-- When I'm not coding, I'm probably noodling at guitar, experimenting with music, or solving a Rubik's Cube less than 9 seconds. 
+- When I'm not coding, I'm probably noodling at guitar, experimenting with music, or <a href="https://www.worldcubeassociation.org/persons/2024CRUZ08">speedcubing</a>. 
 - I like projects that bring together technology, design, and creativity.
 
 <hr />
