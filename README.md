@@ -12,7 +12,7 @@
 
 I'm a BS Information Technology student from the Philippines with a passion for building SaaS products and web applications.
 
-My current tech stack includes React + Vite and JavaScript for frontend development, with Supabase + PostgreSQL handling backend services and databases.
+My current tech stack includes React + Vite and JavaScript for frontend development, with Supabase and Firebase for handling backend services and databases.
 
 I enjoy turning ideas into functional, user-friendly websites, experimenting with new technologies, and continuously improving my development skills through real-world projects.
 <hr />
