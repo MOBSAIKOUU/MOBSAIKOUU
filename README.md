@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://jaaayy.online" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://btime.site" target="_blank"><img src="https://img.shields.io/badge/BTime-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BTime" /></a>
 </p>
 
 <hr />👨‍💻 About Me
