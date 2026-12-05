@@ -37,16 +37,9 @@ I enjoy turning ideas into functional, user-friendly websites, experimenting wit
   </sub>
 </p>
 
-<hr />
-🌱 Currently Exploring
-
-- React and modern frontend development
-- Full-Stack development using BaaS Platforms(Supabase & Firebase)
-- APIs, authentication, and practical backend fundamentals for custom back-ends
-- Open-source collaboration and Git workflows
 
 <hr />
-🎸 Beyond the Code
+🎸 Outside Code editor
 
 - When I'm not coding, I'm probably noodling at guitar, experimenting with music, or <a href="https://www.worldcubeassociation.org/persons/2024CRUZ08">speedcubing</a>. 
 - I like projects that bring together technology, design, and creativity.
