@@ -24,7 +24,7 @@ I enjoy turning ideas into functional, user-friendly websites, experimenting wit
   <br />
 
   <!-- Backend & Database -->
-  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,nodejs" />
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,nodejs,tailwind" />
   <br />
 
   <img src="https://skillicons.dev/icons?i=py,cs,java,git,github,vscode,vercel" />
